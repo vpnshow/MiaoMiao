@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂秒秒云(MiaoMiao)**
 >
-> [访问官网](https://eoht.net/serve/airport/miaomiao) · [查看套餐与优惠码](https://eoht.net/serve/airport/miaomiao#miaomiao-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/miaomiao#miaomiao-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/miaomiao" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/miaomiao#miaomiao-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/miaomiao#miaomiao-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：探花 ¥14/月、128GB/月；64GB/月特惠年付 ¥79。
 > - **使用方式**：支持兼容客户端的通用订阅；另有 ¥150、100GB 的不限时总流量包。
