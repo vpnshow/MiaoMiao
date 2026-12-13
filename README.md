@@ -12,9 +12,9 @@
 > <a href="https://eoht.net/serve/airport/miaomiao" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/miaomiao#miaomiao-vpn-plans) · [查看使用规则](https://eoht.net/serve/airport/miaomiao#miaomiao-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：探花 ¥14/月、128GB/月；64GB/月特惠年付 ¥79。
+> - **专属优惠**：`eoht` 享 8 折，适用的年付套餐按年付标价再打 8 折。
 > - **使用方式**：支持兼容客户端的通用订阅；另有 ¥150、100GB 的不限时总流量包。
 > - **付费试用**：10GB 标价 ¥15，付款选项为月付，不能复购。
-> - **专属优惠**：`eoht` 享 8 折，适用的年付套餐按年付标价再打 8 折。
 >
 
 秒秒云(MiaoMiao) 的套餐页主打**中转高速节点、多流媒体与 GPT 解锁服务**，支持通用订阅。常规月付从 **¥14、128GB/月**起，另有年付特惠、max 套餐、100GB 不限时流量包和不可复购的 10GB 付费试用。
